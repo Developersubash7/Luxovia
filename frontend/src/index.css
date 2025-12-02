@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+#root {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+.rabbit-red{
+    @apply bg-[#ea2e0e]
+}
+.nav-links{
+    @apply text-gray-700 hover:text-black text-xs md:text-lg font-medium 
+}
+/* Hide scrollbar for all browsers */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+

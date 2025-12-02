@@ -245,7 +245,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
-import { setFilters } from "../../Redux/productSlice";
+import { setFilters } from "../../redux/productSlice";
 
 const FilteredSideBar = () => {
   const [searchParams, setSearchParams] = useSearchParams();
